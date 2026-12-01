@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/molmo2-logo.png" alt="Molmo Logo" width="800" style="margin-left:'auto' margin-right:'auto' display:'block'"/>
+  <img src="assets/molmo-3-lockup-pink.png" alt="Molmo Logo" width="800" style="margin-left:'auto' margin-right:'auto' display:'block'"/>
   <br>
   <br>
   <h1>Molmo3: Multimodal Open Language Model</h1>
